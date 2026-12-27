@@ -115,3 +115,16 @@ Ensure you have React Native and its dependencies set up on your development mac
 
 
 This installation guide is a standard approach for React Native apps and should be suitable for your project. Make sure to test these steps to confirm they work as expected with your specific app setup.
+
+---
+
+## Author & maintainer
+
+**Enis Gjini** — Full-Stack Engineer & founder of [ANEN Builds](https://anenbuilds.com)  
+Kosovo · Available worldwide
+
+I build software for products that don't fit into templates — real-time 3D configurators, custom commerce platforms, business software and AI-powered tools — from the first interface to the infrastructure behind it.
+
+**YourBMI — BMI Calculator App** is part of my project portfolio. It is built with Expo, React. See [AUTHOR.md](AUTHOR.md) for my full profile.
+
+[GitHub](https://github.com/enisgjinii) · [Portfolio](https://enis-gjini.framer.website/) · [ANEN Builds](https://anenbuilds.com) · [LinkedIn](https://linkedin.com/in/enisgjinii) · [hello@enis.dev](mailto:hello@enis.dev)
